@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDo List</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==========================
+         Header
+    =========================== -->
+    <header class="header">
+
+        <h1>📝 My Tasks</h1>
+
+        <button id="themeBtn">
+            🌙 Dark Mode
+        </button>
+
+    </header>
+
+
+    <!-- ==========================
+         Main Container
+    =========================== -->
+    <div class="container">
+
+        <h1>ToDo List</h1>
+        <p>Make your work easier ✨</p>
+
+
+        <!-- ==========================
+             Add Task Form
+        =========================== -->
+        <form>
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="Enter your task..."
+            >
+
+            <select id="priority">
+                <option value="Low">Low</option>
+                <option value="Medium">Medium</option>
+                <option value="High">High</option>
+            </select>
+
+            <input
+                type="date"
+                id="dueDate"
+            >
+
+            <button
+                type="submit"
+                id="addBtn"
+            >
+                Add
+            </button>
+
+        </form>
+
+
+        <!-- ==========================
+             Filters
+        =========================== -->
+        <div class="filters">
+
+            <button type="button" id="allBtn">
+                All
+            </button>
+
+            <button type="button" id="completedBtn">
+                Completed
+            </button>
+
+            <button type="button" id="pendingBtn">
+                Pending
+            </button>
+
+            <button type="button" id="highBtn">
+                High
+            </button>
+
+            <button type="button" id="mediumBtn">
+                Medium
+            </button>
+
+            <button type="button" id="lowBtn">
+                Low
+            </button>
+
+            <button type="button" id="sortDateBtn">
+                📅 Sort by Date
+            </button>
+
+        </div>
+
+
+        <!-- ==========================
+             Search
+        =========================== -->
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="🔍 Search tasks..."
+        >
+
+
+        <!-- ==========================
+             Task List
+        =========================== -->
+        <ul id="taskList"></ul>
+
+
+        <!-- ==========================
+             Statistics
+        =========================== -->
+        <div id="status">
+
+            <div class="statCard">
+                <h3>Total</h3>
+                <span id="totalTasks">0</span>
+            </div>
+
+            <div class="statCard">
+                <h3>Completed</h3>
+                <span id="completedTasks">0</span>
+            </div>
+
+            <div class="statCard">
+                <h3>Remaining</h3>
+                <span id="remainingTasks">0</span>
+            </div>
+
+        </div>
+
+    </div>
+<div id="toast"></div>
+    <script src="script.js"></script>
+
+</body>
+</html>
